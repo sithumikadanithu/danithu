@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <title>Project One | Danithu</title>
+    <title>Ubuntu Homelab &amp; AI Server | Danithu</title>
     <meta
       name="description"
-      content="Danithu: aspiring entrepreneur, AI enthusiast and web designer from Sri Lanka."
+      content="A self-hosted Ubuntu homelab combining local AI, media streaming, file management, private search and password management with Docker."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
@@ -21,11 +21,52 @@
   <body data-p="projects">
     <main>
       <a class="btn" href="projects.html" data-t="back"></a>
-      <h2 style="margin-top: 30px">Project One</h2>
+      <h2 style="margin-top: 30px">Ubuntu Homelab &amp; AI Server</h2>
+      <p class="sm">Self-hosted infrastructure · Ubuntu Server · Docker · Local AI</p>
       <div class="im pimg" style="--i: url(images/p1.jpg)"></div>
+
+      <h3>Overview</h3>
       <p>
-        Design this page however you like: add the story, screenshots, tools
-        used and links.
+        I built and configured a home server using Ubuntu Server to learn Linux
+        administration, self-hosting, networking and practical AI deployment.
+        The goal is to run useful services on hardware I manage myself instead
+        of depending entirely on hosted platforms.
+      </p>
+
+      <h3 style="margin-top: 28px">Services running on the server</h3>
+      <ul>
+        <li><strong>Ollama + Phi-3 Mini:</strong> runs a language model locally.</li>
+        <li><strong>Open WebUI:</strong> provides a browser-based interface for local AI models.</li>
+        <li><strong>Jellyfin:</strong> organizes and streams my personal media library.</li>
+        <li><strong>FileBrowser Quantum:</strong> provides web-based access to server files.</li>
+        <li><strong>SearXNG:</strong> provides a self-hosted metasearch interface.</li>
+        <li><strong>Vaultwarden:</strong> runs a self-hosted password-management service.</li>
+        <li><strong>Caddy:</strong> handles web-server and reverse-proxy tasks.</li>
+      </ul>
+
+      <h3 style="margin-top: 28px">Technology</h3>
+      <div class="chips">
+        <span>Ubuntu Server 22.04</span>
+        <span>Docker</span>
+        <span>Docker Compose</span>
+        <span>Linux</span>
+        <span>Ollama</span>
+        <span>Networking</span>
+        <span>Self-hosting</span>
+      </div>
+
+      <h3 style="margin-top: 28px">What I learned</h3>
+      <ul>
+        <li>Deploying and managing services with Docker Compose.</li>
+        <li>Working with Linux storage, permissions and SSH administration.</li>
+        <li>Running local AI models and connecting them to a web interface.</li>
+        <li>Managing multiple services, ports and reverse-proxy configuration.</li>
+        <li>Building a practical home-lab environment with limited hardware.</li>
+      </ul>
+
+      <p style="margin-top: 28px">
+        This is an ongoing personal project. The services and configuration may
+        change as I expand the server and improve its security and reliability.
       </p>
     </main>
   </body>
