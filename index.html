@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Danithu</title>
+    <meta
+      name="description"
+      content="Danithu: aspiring entrepreneur, AI enthusiast and web designer from Sri Lanka."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&family=Unbounded:wght@600;700&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+
+  <body data-p="index">
+    <main>
+      <section class="hero">
+        <div>
+          <p class="sm rv" data-t="hi"></p>
+          <h1 class="rv">Danithu</h1>
+          <div id="role"></div>
+          <a class="btn p" href="projects.html" data-t="cta1"></a>
+          <a class="btn" href="contact.html" data-t="cta2"></a>
+        </div>
+
+        <div class="orb rv">
+          <canvas id="orb"></canvas>
+          <div class="ph">
+            <img
+              src="images/danithu.jpg"
+              alt="Danithu"
+              onerror="this.style.opacity = 0"
+            />
+          </div>
+        </div>
+      </section>
+
+      <div class="chips rv">
+        <span>AI</span>
+        <span>Web Design</span>
+        <span>Entrepreneurship</span>
+        <span>Programming</span>
+        <span>Networking</span>
+      </div>
+
+      <section class="ask rv">
+        <h2 data-t="askT"></h2>
+        <p class="sm" data-t="askS"></p>
+        <div class="qs" id="qs"></div>
+        <div class="ans" id="ans" aria-live="polite"></div>
+      </section>
+    </main>
+  </body>
+</html>
