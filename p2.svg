@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10131b"/><stop offset="1" stop-color="#292d38"/></linearGradient>
+ <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1eee7"/><stop offset="1" stop-color="#bfc3c7"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#000" flood-opacity=".35"/></filter>
+</defs>
+<rect width="1200" height="800" fill="url(#bg)"/>
+<circle cx="1020" cy="110" r="260" fill="#e7b65a" opacity=".08"/>
+<path d="M0 650L1200 420V800H0Z" fill="#e7b65a" opacity=".08"/>
+<g filter="url(#shadow)" transform="translate(620 105) rotate(-8 230 280)">
+ <path d="M180 70L280 25L380 70L510 145L445 260L390 225L390 570L170 570L170 225L115 260L50 145Z" fill="url(#shirt)" stroke="#fff" stroke-opacity=".45" stroke-width="5"/>
+ <path d="M180 70Q230 150 280 150Q330 150 380 70" fill="none" stroke="#8c9298" stroke-width="9"/>
+ <path d="M170 225L170 570M390 225L390 570" stroke="#9ca3aa" stroke-opacity=".55" stroke-width="3"/>
+ <text x="280" y="330" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="bold" letter-spacing="8" fill="#171a22">CYPER</text>
+ <path d="M215 350H345" stroke="#c49a4e" stroke-width="5"/>
+ <text x="280" y="385" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="5" fill="#555b64">CLOTHING</text>
+</g>
+<g transform="translate(90 170)">
+ <text x="0" y="0" fill="#e7b65a" font-family="Arial,sans-serif" font-size="22" font-weight="bold" letter-spacing="7">APPAREL CONCEPT</text>
+ <text x="0" y="105" fill="#fff" font-family="Arial,sans-serif" font-size="76" font-weight="bold" letter-spacing="-2">CYPER</text>
+ <text x="0" y="160" fill="#fff" font-family="Arial,sans-serif" font-size="27" letter-spacing="10">CLOTHING</text>
+ <path d="M0 205H240" stroke="#e7b65a" stroke-width="4"/>
+ <text x="0" y="255" fill="#c6c8ce" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">BRAND • STYLE • IDENTITY</text>
+</g>
+<text x="90" y="735" fill="#9297a1" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">BUSINESS RESEARCH PROJECT</text>
+</svg>
